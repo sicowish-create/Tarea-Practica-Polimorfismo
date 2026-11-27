@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Streaming Musical</title>
+</head>
+<body>
+    <h1>Plataforma de Streaming Musical</h1>
+
+    <section id="secFormulario" hidden>
+        <h2>Nueva suscripción</h2>
+        <form id="formSuscripcion">
+            <label for="inCorreo">Correo:</label>
+            <input id="inCorreo" type="email" required><br><br>
+
+            <label for="selTipo">Tipo de plan:</label>
+            <select id="selTipo">
+                <option value="Estudiante">Estudiante</option>
+                <option value="Duo">Dúo</option>
+            </select><br><br>
+
+            <div id="divVigente">
+                <label>
+                    <input type="checkbox" id="chkVigente"> Carnet vigente
+                </label><br><br>
+            </div>
+
+            <button type="submit">Guardar</button>
+            <button id="btCancelar" type="button">Cancelar</button>
+        </form>
+    </section>
+
+    <section id="secReporte">
+        <h2>Reporte</h2>
+        <div id="salidaDetalle"></div>
+        <p>Ingreso total mensual: <label id="lblIngresoTotal">$0</label></p>
+        <p>Suscripciones estudiantiles con descuento vigente: <label id="lblEstudiantesDescuento">0</label></p>
+        <p>Capacidad total de descargas: <label id="lblCapacidadDescargas">0 canciones</label></p>
+
+        <button id="btNuevaSuscripcion" type="button">Agregar suscripción</button>
+    </section>
+
+    <script type="module" src="./dist/controllers/cPlataforma.js"></script>
+</body>
+</html>
